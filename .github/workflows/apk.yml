@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: unzip -o atelier.zip && gradle assembleDebug
+      - run: unzip -o DOC-20261225-WA0000.zip && gradle assembleDebug 
       - uses: actions/upload-artifact@v4
         with:
           name: atelier-apk
